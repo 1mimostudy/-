@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>&#24494;&#20449;&#25991;&#31456;&#37319;&#38598;&#21488; &#183; Field Console</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body data-theme="light">
+  <div class="atmosphere" aria-hidden="true"><span class="orb orb-a"></span><span class="orb orb-b"></span><span class="orb orb-c"></span><span class="grain"></span></div>
+  <div class="app-shell">
+    <aside class="rail">
+      <a class="brand" href="/" aria-label="&#22238;&#21040;&#39318;&#39029;"><span class="brand-mark">&#37319;</span><span><strong>FIELD UNIT</strong><small>&#20844;&#20247;&#21495;&#37319;&#38598;&#21488;</small></span></a>
+      <div class="rail-label">&#37319;&#38598;&#27169;&#22359; / 01&#8212;06</div>
+      <nav id="modeNav" class="mode-nav" aria-label="&#21151;&#33021;&#36873;&#25321;"></nav>
+      <div class="rail-note"><span class="note-index">LOCAL</span><p>&#20165;&#30417;&#21548;&#26412;&#26426;&#22320;&#22336;&#12290;&#20250;&#35805;&#38142;&#25509;&#19981;&#20250;&#31163;&#24320;&#20320;&#30340;&#30005;&#33041;&#12290;</p><div class="pulse-line"><i></i><span>&#30740;&#31350;&#27169;&#24335;</span></div></div>
+    </aside>
+    <main>
+      <header class="topbar">
+        <div class="system-state"><span id="healthDot" class="health-dot"></span><span id="healthText">&#27491;&#22312;&#36830;&#25509;&#26412;&#22320;&#26381;&#21153;</span></div>
+        <div class="top-actions"><span class="date-stamp" id="dateStamp"></span><button id="themeToggle" class="icon-button" type="button" aria-label="&#20999;&#25442;&#26126;&#26263;&#20027;&#39064;">&#9680;</button></div>
+      </header>
+      <section class="hero">
+        <div class="hero-copy"><h1>&#24494;&#20449;&#20844;&#20247;&#21495;&#20449;&#24687;&#29228;&#21462;&#24179;&#21488;</h1></div>
+      </section>
+      <section class="workspace">
+        <article class="panel control-panel">
+          <div class="panel-head"><div><span class="eyebrow" id="modeEyebrow">MODULE 01</span><h2 id="modeTitle">&#33719;&#21462;&#20844;&#20247;&#21495;&#20027;&#39029;</h2></div><span class="mode-glyph" id="modeGlyph">&#8599;</span></div>
+          <p class="mode-description" id="modeDescription"></p>
+          <form id="taskForm" autocomplete="off">
+            <div id="dynamicFields" class="field-grid"></div>
+            <div class="form-foot"><p><b>&#25552;&#31034;</b>&#65306;&#39057;&#32321;&#35831;&#27714;&#21487;&#33021;&#35302;&#21457;&#24494;&#20449;&#39564;&#35777;&#65292;&#35831;&#25511;&#21046;&#26085;&#26399;&#33539;&#22260;&#12290;</p><button id="submitButton" class="launch-button" type="submit"><span>&#24320;&#22987;&#25191;&#34892;</span><i>&#8594;</i></button></div>
+          </form>
+        </article>
+        <article class="panel monitor-panel">
+          <div class="panel-head compact"><div><span class="eyebrow">LIVE SIGNAL</span><h2>&#20219;&#21153;&#30417;&#35270;&#22120;</h2></div><span id="taskBadge" class="task-badge idle">&#24453;&#21629;</span></div>
+          <div class="telemetry"><div><small>&#20219;&#21153;&#32534;&#21495;</small><strong id="taskId">&#8212;</strong></div><div><small>&#36816;&#34892;&#26102;&#38388;</small><strong id="elapsed">00:00</strong></div><div><small>&#26085;&#24535;&#34892;&#25968;</small><strong id="lineCount">000</strong></div></div>
+          <div class="signal-track" id="signalTrack"><i></i></div>
+          <div class="terminal" id="terminal" role="log" aria-live="polite"><div class="terminal-empty"><span>&#9676;</span><p>&#36873;&#25321;&#24038;&#20391;&#27169;&#22359;&#24182;&#25552;&#20132;&#20219;&#21153;&#65292;&#23454;&#26102;&#26085;&#24535;&#20250;&#26174;&#31034;&#22312;&#36825;&#37324;&#12290;</p></div></div>
+          <div class="result-strip"><span>OUTPUT</span><p>&#32467;&#26524;&#40664;&#35748;&#20445;&#23384;&#22312;&#39033;&#30446;&#30340; <code>all_data</code> &#30446;&#24405;&#12290;</p></div>
+        </article>
+      </section>
+      <footer><span>ACCESS WECHAT ARTICLE</span><span>LOCAL RESEARCH CONSOLE &#183; <b id="footerYear"></b></span></footer>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
